@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-label="Illustration de Port El Kantaoui">
+<title>Illustration originale de Port El Kantaoui — KACHFA</title>
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#57929a"/><stop offset="1" stop-color="#f8f4e9"/></linearGradient>
+ <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#edd9b5"/><stop offset="1" stop-color="#bd9462"/></linearGradient>
+ <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#57929a"/><stop offset="1" stop-color="#314d4a"/></linearGradient>
+ <pattern id="grain" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r="1" fill="#f8f4e9" opacity=".15"/><circle cx="15" cy="14" r="1" fill="#314d4a" opacity=".08"/></pattern>
+</defs>
+<rect width="960" height="640" fill="url(#sky)"/>
+<circle cx="708" cy="150" r="50" fill="#bd9462" opacity=".95"/>
+<path d="M0 393 Q150 308 310 368 T650 346 T960 386 L960 640 L0 640Z" fill="#314d4a" opacity=".72"/>
+<path d="M0 408 Q190 328 390 416 T760 380 T960 433 L960 640 L0 640Z" fill="#57929a" opacity=".72"/>
+
+<rect x="0" y="390" width="960" height="250" rx="0" fill="url(#water)" stroke="none" stroke-width="0"/>
+<path d="M-30 425 Q130 401 280 425 T590 425 T990 425" fill="none" stroke="#edd9b5" stroke-width="5" opacity="0.5"/>
+<path d="M-30 462 Q130 438 280 462 T590 462 T990 462" fill="none" stroke="#f8f4e9" stroke-width="5" opacity="0.5"/>
+<path d="M-30 508 Q130 484 280 508 T590 508 T990 508" fill="none" stroke="#edd9b5" stroke-width="5" opacity="0.5"/>
+<path d="M-30 559 Q130 535 280 559 T590 559 T990 559" fill="none" stroke="#f8f4e9" stroke-width="5" opacity="0.5"/>
+<path d="M-30 586 Q130 562 280 586 T590 586 T990 586" fill="none" stroke="#edd9b5" stroke-width="5" opacity="0.5"/>
+<path d="M0 405 Q160 350 340 395 T680 402 T960 385 L960 430 L0 430Z" fill="#edd9b5" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M200 430 l64.0 0 l-9.600000000000001 19.200000000000003 l-43.2 0Z" fill="#314d4a" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M232.0 430 L232.0 386.0" fill="none" stroke="#f8f4e9" stroke-width="4" opacity="1" stroke-linecap="round"/>
+<path d="M233.6 388.4 l22.400000000000002 30.400000000000002 l-22.400000000000002 0Z" fill="#f8f4e9" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M430 465 l80.0 0 l-12.0 24.0 l-54.0 0Z" fill="#314d4a" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M470.0 465 L470.0 410.0" fill="none" stroke="#f8f4e9" stroke-width="4" opacity="1" stroke-linecap="round"/>
+<path d="M472.0 413.0 l28.0 38.0 l-28.0 0Z" fill="#f8f4e9" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M700 425 l57.599999999999994 0 l-8.64 17.28 l-38.879999999999995 0Z" fill="#314d4a" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M728.8 425 L728.8 385.4" fill="none" stroke="#f8f4e9" stroke-width="4" opacity="1" stroke-linecap="round"/>
+<path d="M730.24 387.56 l20.16 27.36 l-20.16 0Z" fill="#f8f4e9" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="0" y="0" width="960" height="640" rx="0" fill="url(#grain)" stroke="none" stroke-width="0"/>
+<rect x="28" y="28" width="904" height="584" rx="22" fill="none" stroke="#f8f4e9" stroke-width="3"/>
+<rect x="28" y="540" width="904" height="72" rx="0" fill="#314d4a" stroke="none" stroke-width="0"/>
+<text x="62" y="585" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#f8f4e9">Port El Kantaoui</text>
+<text x="900" y="582" text-anchor="end" font-family="Arial, sans-serif" font-size="18" letter-spacing="3" fill="#bd9462">ILLUSTRATION · KACHFA</text>
+</svg>

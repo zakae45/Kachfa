@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-label="Illustration de Métlaoui">
+<title>Illustration originale de Métlaoui — KACHFA</title>
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#588a7b"/><stop offset="1" stop-color="#f7f5ef"/></linearGradient>
+ <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e8ddc8"/><stop offset="1" stop-color="#c2a16d"/></linearGradient>
+ <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#588a7b"/><stop offset="1" stop-color="#3c5e46"/></linearGradient>
+ <pattern id="grain" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r="1" fill="#f7f5ef" opacity=".15"/><circle cx="15" cy="14" r="1" fill="#3c5e46" opacity=".08"/></pattern>
+</defs>
+<rect width="960" height="640" fill="url(#sky)"/>
+<circle cx="766" cy="103" r="40" fill="#c2a16d" opacity=".95"/>
+<path d="M0 406 Q150 321 310 381 T650 359 T960 399 L960 640 L0 640Z" fill="#3c5e46" opacity=".72"/>
+<path d="M0 414 Q190 334 390 422 T760 386 T960 439 L960 640 L0 640Z" fill="#588a7b" opacity=".72"/>
+
+<path d="M0 430 Q210 300 420 430 T960 405 L960 640 L0 640Z" fill="#c2a16d" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M0 510 Q250 370 500 500 T960 490 L960 640 L0 640Z" fill="#e8ddc8" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M0 250 L180 300 L280 640 L0 640Z" fill="#bd875f" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M960 220 L780 300 L680 640 L960 640Z" fill="#bd875f" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M390 470 Q480 430 570 470" fill="none" stroke="#588a7b" stroke-width="7" opacity="1"/>
+<rect x="390" y="440" width="180" height="65" rx="10" fill="#3c5e46" stroke="none" stroke-width="0"/>
+<circle cx="420" cy="515" r="17" fill="#3c5e46" stroke="#f7f5ef" stroke-width="5"/>
+<circle cx="475" cy="515" r="17" fill="#3c5e46" stroke="#f7f5ef" stroke-width="5"/>
+<circle cx="530" cy="515" r="17" fill="#3c5e46" stroke="#f7f5ef" stroke-width="5"/>
+<rect x="0" y="0" width="960" height="640" rx="0" fill="url(#grain)" stroke="none" stroke-width="0"/>
+<rect x="28" y="28" width="904" height="584" rx="22" fill="none" stroke="#f7f5ef" stroke-width="3"/>
+<rect x="28" y="540" width="904" height="72" rx="0" fill="#3c5e46" stroke="none" stroke-width="0"/>
+<text x="62" y="585" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#f7f5ef">Métlaoui</text>
+<text x="900" y="582" text-anchor="end" font-family="Arial, sans-serif" font-size="18" letter-spacing="3" fill="#c2a16d">ILLUSTRATION · KACHFA</text>
+</svg>

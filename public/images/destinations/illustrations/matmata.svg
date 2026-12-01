@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-label="Illustration de Matmata">
+<title>Illustration originale de Matmata — KACHFA</title>
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#588a7b"/><stop offset="1" stop-color="#f7f5ef"/></linearGradient>
+ <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e8ddc8"/><stop offset="1" stop-color="#c2a16d"/></linearGradient>
+ <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#588a7b"/><stop offset="1" stop-color="#3c5e46"/></linearGradient>
+ <pattern id="grain" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r="1" fill="#f7f5ef" opacity=".15"/><circle cx="15" cy="14" r="1" fill="#3c5e46" opacity=".08"/></pattern>
+</defs>
+<rect width="960" height="640" fill="url(#sky)"/>
+<circle cx="707" cy="111" r="38" fill="#c2a16d" opacity=".95"/>
+<path d="M0 401 Q150 316 310 376 T650 354 T960 394 L960 640 L0 640Z" fill="#3c5e46" opacity=".72"/>
+<path d="M0 431 Q190 351 390 439 T760 403 T960 456 L960 640 L0 640Z" fill="#588a7b" opacity=".72"/>
+
+<path d="M0 430 Q210 300 420 430 T960 405 L960 640 L0 640Z" fill="#c2a16d" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M0 510 Q250 370 500 500 T960 490 L960 640 L0 640Z" fill="#e8ddc8" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M220 410 q55 -90 110 0Z" fill="#c2a16d" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M410 410 q55 -90 110 0Z" fill="#c2a16d" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M620 410 q55 -90 110 0Z" fill="#c2a16d" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M770 410 q55 -90 110 0Z" fill="#c2a16d" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="340" y="355" width="100" height="115" rx="2" fill="#b8784f" stroke="#3c5e46" stroke-width="5"/>
+<rect x="358" y="380" width="17" height="22" rx="2" fill="#3c5e46" stroke="none" stroke-width="0"/>
+<rect x="392" y="380" width="17" height="22" rx="2" fill="#3c5e46" stroke="none" stroke-width="0"/>
+<rect x="358" y="414" width="17" height="22" rx="2" fill="#3c5e46" stroke="none" stroke-width="0"/>
+<rect x="392" y="414" width="17" height="22" rx="2" fill="#3c5e46" stroke="none" stroke-width="0"/>
+<rect x="358" y="448" width="17" height="22" rx="2" fill="#3c5e46" stroke="none" stroke-width="0"/>
+<rect x="392" y="448" width="17" height="22" rx="2" fill="#3c5e46" stroke="none" stroke-width="0"/>
+<rect x="455" y="325" width="120" height="145" rx="2" fill="#b8784f" stroke="#3c5e46" stroke-width="5"/>
+<rect x="473" y="350" width="17" height="22" rx="2" fill="#3c5e46" stroke="none" stroke-width="0"/>
+<rect x="507" y="350" width="17" height="22" rx="2" fill="#3c5e46" stroke="none" stroke-width="0"/>
+<rect x="541" y="350" width="17" height="22" rx="2" fill="#3c5e46" stroke="none" stroke-width="0"/>
+<rect x="473" y="384" width="17" height="22" rx="2" fill="#3c5e46" stroke="none" stroke-width="0"/>
+<rect x="507" y="384" width="17" height="22" rx="2" fill="#3c5e46" stroke="none" stroke-width="0"/>
+<rect x="541" y="384" width="17" height="22" rx="2" fill="#3c5e46" stroke="none" stroke-width="0"/>
+<rect x="473" y="418" width="17" height="22" rx="2" fill="#3c5e46" stroke="none" stroke-width="0"/>
+<rect x="507" y="418" width="17" height="22" rx="2" fill="#3c5e46" stroke="none" stroke-width="0"/>
+<rect x="541" y="418" width="17" height="22" rx="2" fill="#3c5e46" stroke="none" stroke-width="0"/>
+<rect x="473" y="452" width="17" height="22" rx="2" fill="#3c5e46" stroke="none" stroke-width="0"/>
+<rect x="507" y="452" width="17" height="22" rx="2" fill="#3c5e46" stroke="none" stroke-width="0"/>
+<rect x="541" y="452" width="17" height="22" rx="2" fill="#3c5e46" stroke="none" stroke-width="0"/>
+<rect x="590" y="370" width="90" height="100" rx="2" fill="#b8784f" stroke="#3c5e46" stroke-width="5"/>
+<rect x="608" y="395" width="17" height="22" rx="2" fill="#3c5e46" stroke="none" stroke-width="0"/>
+<rect x="642" y="395" width="17" height="22" rx="2" fill="#3c5e46" stroke="none" stroke-width="0"/>
+<rect x="608" y="429" width="17" height="22" rx="2" fill="#3c5e46" stroke="none" stroke-width="0"/>
+<rect x="642" y="429" width="17" height="22" rx="2" fill="#3c5e46" stroke="none" stroke-width="0"/>
+<circle cx="170" cy="455" r="74" fill="#c2a16d" stroke="#f7f5ef" stroke-width="8"/>
+<rect x="142" y="455" width="56" height="60" rx="25" fill="#3c5e46" stroke="none" stroke-width="0"/>
+<circle cx="720" cy="455" r="74" fill="#c2a16d" stroke="#f7f5ef" stroke-width="8"/>
+<rect x="692" y="455" width="56" height="60" rx="25" fill="#3c5e46" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="960" height="640" rx="0" fill="url(#grain)" stroke="none" stroke-width="0"/>
+<rect x="28" y="28" width="904" height="584" rx="22" fill="none" stroke="#f7f5ef" stroke-width="3"/>
+<rect x="28" y="540" width="904" height="72" rx="0" fill="#3c5e46" stroke="none" stroke-width="0"/>
+<text x="62" y="585" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#f7f5ef">Matmata</text>
+<text x="900" y="582" text-anchor="end" font-family="Arial, sans-serif" font-size="18" letter-spacing="3" fill="#c2a16d">ILLUSTRATION · KACHFA</text>
+</svg>

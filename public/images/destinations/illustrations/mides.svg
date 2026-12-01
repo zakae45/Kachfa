@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-label="Illustration de Midès">
+<title>Illustration originale de Midès — KACHFA</title>
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#477f87"/><stop offset="1" stop-color="#f8f7f2"/></linearGradient>
+ <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e8ddc8"/><stop offset="1" stop-color="#b69a70"/></linearGradient>
+ <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#477f87"/><stop offset="1" stop-color="#244c3b"/></linearGradient>
+ <pattern id="grain" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r="1" fill="#f8f7f2" opacity=".15"/><circle cx="15" cy="14" r="1" fill="#244c3b" opacity=".08"/></pattern>
+</defs>
+<rect width="960" height="640" fill="url(#sky)"/>
+<circle cx="736" cy="140" r="37" fill="#b69a70" opacity=".95"/>
+<path d="M0 396 Q150 311 310 371 T650 349 T960 389 L960 640 L0 640Z" fill="#244c3b" opacity=".72"/>
+<path d="M0 370 Q190 290 390 378 T760 342 T960 395 L960 640 L0 640Z" fill="#477f87" opacity=".72"/>
+
+<path d="M0 430 Q210 300 420 430 T960 405 L960 640 L0 640Z" fill="#b69a70" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M0 510 Q250 370 500 500 T960 490 L960 640 L0 640Z" fill="#e8ddc8" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M0 250 L180 300 L280 640 L0 640Z" fill="#bd875f" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M960 220 L780 300 L680 640 L960 640Z" fill="#bd875f" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M390 470 Q480 430 570 470" fill="none" stroke="#477f87" stroke-width="7" opacity="1"/>
+<rect x="0" y="0" width="960" height="640" rx="0" fill="url(#grain)" stroke="none" stroke-width="0"/>
+<rect x="28" y="28" width="904" height="584" rx="22" fill="none" stroke="#f8f7f2" stroke-width="3"/>
+<rect x="28" y="540" width="904" height="72" rx="0" fill="#244c3b" stroke="none" stroke-width="0"/>
+<text x="62" y="585" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#f8f7f2">Midès</text>
+<text x="900" y="582" text-anchor="end" font-family="Arial, sans-serif" font-size="18" letter-spacing="3" fill="#b69a70">ILLUSTRATION · KACHFA</text>
+</svg>

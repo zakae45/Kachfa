@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-label="Illustration de Kasserine">
+<title>Illustration originale de Kasserine — KACHFA</title>
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#57929a"/><stop offset="1" stop-color="#f8f4e9"/></linearGradient>
+ <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#edd9b5"/><stop offset="1" stop-color="#bd9462"/></linearGradient>
+ <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#57929a"/><stop offset="1" stop-color="#314d4a"/></linearGradient>
+ <pattern id="grain" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r="1" fill="#f8f4e9" opacity=".15"/><circle cx="15" cy="14" r="1" fill="#314d4a" opacity=".08"/></pattern>
+</defs>
+<rect width="960" height="640" fill="url(#sky)"/>
+<circle cx="784" cy="156" r="54" fill="#bd9462" opacity=".95"/>
+<path d="M0 369 Q150 284 310 344 T650 322 T960 362 L960 640 L0 640Z" fill="#314d4a" opacity=".72"/>
+<path d="M0 415 Q190 335 390 423 T760 387 T960 440 L960 640 L0 640Z" fill="#57929a" opacity=".72"/>
+
+<path d="M0 410 Q130 300 270 380 T520 360 T960 400 L960 640 L0 640Z" fill="url(#ground)" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="116.0" y="416.0" width="8.0" height="44.0" rx="0" fill="#314d4a" stroke="none" stroke-width="0"/>
+<path d="M120 348.0 l-38.400000000000006 68.0 h76.80000000000001Z" fill="#314d4a" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M120 376.0 l-29.6 52.800000000000004 h59.2Z" fill="#57929a" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="245.0" y="375.0" width="10.0" height="55.0" rx="0" fill="#314d4a" stroke="none" stroke-width="0"/>
+<path d="M250 290.0 l-48.0 85.0 h96.0Z" fill="#314d4a" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M250 325.0 l-37.0 66.0 h74.0Z" fill="#57929a" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="755.25" y="387.75" width="9.5" height="52.25" rx="0" fill="#314d4a" stroke="none" stroke-width="0"/>
+<path d="M760 307.0 l-45.599999999999994 80.75 h91.19999999999999Z" fill="#314d4a" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M760 340.25 l-35.15 62.699999999999996 h70.3Z" fill="#57929a" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="846.4" y="430.4" width="7.199999999999999" height="39.6" rx="0" fill="#314d4a" stroke="none" stroke-width="0"/>
+<path d="M850 369.2 l-34.56 61.199999999999996 h69.12Z" fill="#314d4a" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M850 394.4 l-26.64 47.519999999999996 h53.28Z" fill="#57929a" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="0" y="0" width="960" height="640" rx="0" fill="url(#grain)" stroke="none" stroke-width="0"/>
+<rect x="28" y="28" width="904" height="584" rx="22" fill="none" stroke="#f8f4e9" stroke-width="3"/>
+<rect x="28" y="540" width="904" height="72" rx="0" fill="#314d4a" stroke="none" stroke-width="0"/>
+<text x="62" y="585" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#f8f4e9">Kasserine</text>
+<text x="900" y="582" text-anchor="end" font-family="Arial, sans-serif" font-size="18" letter-spacing="3" fill="#bd9462">ILLUSTRATION · KACHFA</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-label="Illustration de Le Kef">
+<title>Illustration originale de Le Kef — KACHFA</title>
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#588a7b"/><stop offset="1" stop-color="#f7f5ef"/></linearGradient>
+ <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e8ddc8"/><stop offset="1" stop-color="#c2a16d"/></linearGradient>
+ <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#588a7b"/><stop offset="1" stop-color="#3c5e46"/></linearGradient>
+ <pattern id="grain" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r="1" fill="#f7f5ef" opacity=".15"/><circle cx="15" cy="14" r="1" fill="#3c5e46" opacity=".08"/></pattern>
+</defs>
+<rect width="960" height="640" fill="url(#sky)"/>
+<circle cx="805" cy="151" r="40" fill="#c2a16d" opacity=".95"/>
+<path d="M0 387 Q150 302 310 362 T650 340 T960 380 L960 640 L0 640Z" fill="#3c5e46" opacity=".72"/>
+<path d="M0 427 Q190 347 390 435 T760 399 T960 452 L960 640 L0 640Z" fill="#588a7b" opacity=".72"/>
+
+<path d="M0 445 Q220 380 430 425 T960 410 L960 640 L0 640Z" fill="#c2a16d" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="270" y="300" width="420" height="185" rx="5" fill="#bd875f" stroke="#3c5e46" stroke-width="8"/>
+<rect x="310" y="330" width="45" height="55" rx="18" fill="#3c5e46" stroke="none" stroke-width="0"/>
+<rect x="420" y="330" width="45" height="55" rx="18" fill="#3c5e46" stroke="none" stroke-width="0"/>
+<rect x="530" y="330" width="45" height="55" rx="18" fill="#3c5e46" stroke="none" stroke-width="0"/>
+<rect x="640" y="330" width="45" height="55" rx="18" fill="#3c5e46" stroke="none" stroke-width="0"/>
+<rect x="330" y="410" width="38" height="75" rx="2" fill="#f7f5ef" stroke="none" stroke-width="0"/>
+<rect x="460" y="410" width="38" height="75" rx="2" fill="#f7f5ef" stroke="none" stroke-width="0"/>
+<rect x="590" y="410" width="38" height="75" rx="2" fill="#f7f5ef" stroke="none" stroke-width="0"/>
+<rect x="245" y="240" width="70" height="100" rx="5" fill="#c2a16d" stroke="#3c5e46" stroke-width="7"/>
+<rect x="650" y="240" width="70" height="100" rx="5" fill="#c2a16d" stroke="#3c5e46" stroke-width="7"/>
+<rect x="0" y="0" width="960" height="640" rx="0" fill="url(#grain)" stroke="none" stroke-width="0"/>
+<rect x="28" y="28" width="904" height="584" rx="22" fill="none" stroke="#f7f5ef" stroke-width="3"/>
+<rect x="28" y="540" width="904" height="72" rx="0" fill="#3c5e46" stroke="none" stroke-width="0"/>
+<text x="62" y="585" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#f7f5ef">Le Kef</text>
+<text x="900" y="582" text-anchor="end" font-family="Arial, sans-serif" font-size="18" letter-spacing="3" fill="#c2a16d">ILLUSTRATION · KACHFA</text>
+</svg>

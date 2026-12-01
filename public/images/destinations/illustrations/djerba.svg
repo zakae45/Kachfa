@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-label="Illustration de Djerba">
+<title>Illustration originale de Djerba — KACHFA</title>
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#477f87"/><stop offset="1" stop-color="#f8f7f2"/></linearGradient>
+ <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e8ddc8"/><stop offset="1" stop-color="#b69a70"/></linearGradient>
+ <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#477f87"/><stop offset="1" stop-color="#244c3b"/></linearGradient>
+ <pattern id="grain" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r="1" fill="#f8f7f2" opacity=".15"/><circle cx="15" cy="14" r="1" fill="#244c3b" opacity=".08"/></pattern>
+</defs>
+<rect width="960" height="640" fill="url(#sky)"/>
+<circle cx="747" cy="134" r="49" fill="#b69a70" opacity=".95"/>
+<path d="M0 377 Q150 292 310 352 T650 330 T960 370 L960 640 L0 640Z" fill="#244c3b" opacity=".72"/>
+<path d="M0 422 Q190 342 390 430 T760 394 T960 447 L960 640 L0 640Z" fill="#477f87" opacity=".72"/>
+
+<rect x="0" y="390" width="960" height="250" rx="0" fill="url(#water)" stroke="none" stroke-width="0"/>
+<path d="M-30 425 Q130 401 280 425 T590 425 T990 425" fill="none" stroke="#e8ddc8" stroke-width="5" opacity="0.5"/>
+<path d="M-30 467 Q130 443 280 467 T590 467 T990 467" fill="none" stroke="#f8f7f2" stroke-width="5" opacity="0.5"/>
+<path d="M-30 502 Q130 478 280 502 T590 502 T990 502" fill="none" stroke="#e8ddc8" stroke-width="5" opacity="0.5"/>
+<path d="M-30 555 Q130 531 280 555 T590 555 T990 555" fill="none" stroke="#f8f7f2" stroke-width="5" opacity="0.5"/>
+<path d="M-30 599 Q130 575 280 599 T590 599 T990 599" fill="none" stroke="#e8ddc8" stroke-width="5" opacity="0.5"/>
+<path d="M0 405 Q160 350 340 395 T680 402 T960 385 L960 430 L0 430Z" fill="#e8ddc8" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="0" y="0" width="960" height="640" rx="0" fill="url(#grain)" stroke="none" stroke-width="0"/>
+<rect x="28" y="28" width="904" height="584" rx="22" fill="none" stroke="#f8f7f2" stroke-width="3"/>
+<rect x="28" y="540" width="904" height="72" rx="0" fill="#244c3b" stroke="none" stroke-width="0"/>
+<text x="62" y="585" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#f8f7f2">Djerba</text>
+<text x="900" y="582" text-anchor="end" font-family="Arial, sans-serif" font-size="18" letter-spacing="3" fill="#b69a70">ILLUSTRATION · KACHFA</text>
+</svg>

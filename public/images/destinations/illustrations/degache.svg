@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-label="Illustration de Degache">
+<title>Illustration originale de Degache — KACHFA</title>
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#57929a"/><stop offset="1" stop-color="#f8f4e9"/></linearGradient>
+ <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#edd9b5"/><stop offset="1" stop-color="#bd9462"/></linearGradient>
+ <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#57929a"/><stop offset="1" stop-color="#314d4a"/></linearGradient>
+ <pattern id="grain" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r="1" fill="#f8f4e9" opacity=".15"/><circle cx="15" cy="14" r="1" fill="#314d4a" opacity=".08"/></pattern>
+</defs>
+<rect width="960" height="640" fill="url(#sky)"/>
+<circle cx="729" cy="104" r="38" fill="#bd9462" opacity=".95"/>
+<path d="M0 349 Q150 264 310 324 T650 302 T960 342 L960 640 L0 640Z" fill="#314d4a" opacity=".72"/>
+<path d="M0 365 Q190 285 390 373 T760 337 T960 390 L960 640 L0 640Z" fill="#57929a" opacity=".72"/>
+
+<path d="M0 430 Q210 300 420 430 T960 405 L960 640 L0 640Z" fill="#bd9462" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M0 510 Q250 370 500 500 T960 490 L960 640 L0 640Z" fill="#edd9b5" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="0" y="0" width="960" height="640" rx="0" fill="url(#grain)" stroke="none" stroke-width="0"/>
+<rect x="28" y="28" width="904" height="584" rx="22" fill="none" stroke="#f8f4e9" stroke-width="3"/>
+<rect x="28" y="540" width="904" height="72" rx="0" fill="#314d4a" stroke="none" stroke-width="0"/>
+<text x="62" y="585" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#f8f4e9">Degache</text>
+<text x="900" y="582" text-anchor="end" font-family="Arial, sans-serif" font-size="18" letter-spacing="3" fill="#bd9462">ILLUSTRATION · KACHFA</text>
+</svg>

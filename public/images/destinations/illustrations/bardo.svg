@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-label="Illustration de Musée du Bardo">
+<title>Illustration originale de Musée du Bardo — KACHFA</title>
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#5b9aa0"/><stop offset="1" stop-color="#fbf8f1"/></linearGradient>
+ <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e8d2ad"/><stop offset="1" stop-color="#c29a62"/></linearGradient>
+ <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#5b9aa0"/><stop offset="1" stop-color="#2c5d50"/></linearGradient>
+ <pattern id="grain" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r="1" fill="#fbf8f1" opacity=".15"/><circle cx="15" cy="14" r="1" fill="#2c5d50" opacity=".08"/></pattern>
+</defs>
+<rect width="960" height="640" fill="url(#sky)"/>
+<circle cx="774" cy="118" r="35" fill="#c29a62" opacity=".95"/>
+<path d="M0 350 Q150 265 310 325 T650 303 T960 343 L960 640 L0 640Z" fill="#2c5d50" opacity=".72"/>
+<path d="M0 440 Q190 360 390 448 T760 412 T960 465 L960 640 L0 640Z" fill="#5b9aa0" opacity=".72"/>
+
+<path d="M0 440 Q220 400 440 440 T960 430 L960 640 L0 640Z" fill="url(#ground)" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="270" y="245" width="420" height="240" rx="4" fill="#fbf8f1" stroke="#2c5d50" stroke-width="8"/>
+<path d="M245 250 L480 145 L715 250Z" fill="#c29a62" stroke="#2c5d50" stroke-width="7" opacity="1"/>
+<path d="M330 485 v-125 q55 -80 110 0 v125Z" fill="#5b9aa0" stroke="#2c5d50" stroke-width="6" opacity="1"/>
+<path d="M445 485 v-125 q55 -80 110 0 v125Z" fill="#5b9aa0" stroke="#2c5d50" stroke-width="6" opacity="1"/>
+<path d="M560 485 v-125 q55 -80 110 0 v125Z" fill="#5b9aa0" stroke="#2c5d50" stroke-width="6" opacity="1"/>
+<rect x="0" y="0" width="960" height="640" rx="0" fill="url(#grain)" stroke="none" stroke-width="0"/>
+<rect x="28" y="28" width="904" height="584" rx="22" fill="none" stroke="#fbf8f1" stroke-width="3"/>
+<rect x="28" y="540" width="904" height="72" rx="0" fill="#2c5d50" stroke="none" stroke-width="0"/>
+<text x="62" y="585" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#fbf8f1">Musée du Bardo</text>
+<text x="900" y="582" text-anchor="end" font-family="Arial, sans-serif" font-size="18" letter-spacing="3" fill="#c29a62">ILLUSTRATION · KACHFA</text>
+</svg>

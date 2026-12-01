@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-label="Illustration de Kélibia">
+<title>Illustration originale de Kélibia — KACHFA</title>
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#477f87"/><stop offset="1" stop-color="#f8f7f2"/></linearGradient>
+ <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e8ddc8"/><stop offset="1" stop-color="#b69a70"/></linearGradient>
+ <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#477f87"/><stop offset="1" stop-color="#244c3b"/></linearGradient>
+ <pattern id="grain" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r="1" fill="#f8f7f2" opacity=".15"/><circle cx="15" cy="14" r="1" fill="#244c3b" opacity=".08"/></pattern>
+</defs>
+<rect width="960" height="640" fill="url(#sky)"/>
+<circle cx="731" cy="99" r="42" fill="#b69a70" opacity=".95"/>
+<path d="M0 357 Q150 272 310 332 T650 310 T960 350 L960 640 L0 640Z" fill="#244c3b" opacity=".72"/>
+<path d="M0 390 Q190 310 390 398 T760 362 T960 415 L960 640 L0 640Z" fill="#477f87" opacity=".72"/>
+
+<rect x="0" y="390" width="960" height="250" rx="0" fill="url(#water)" stroke="none" stroke-width="0"/>
+<path d="M-30 421 Q130 397 280 421 T590 421 T990 421" fill="none" stroke="#e8ddc8" stroke-width="5" opacity="0.5"/>
+<path d="M-30 473 Q130 449 280 473 T590 473 T990 473" fill="none" stroke="#f8f7f2" stroke-width="5" opacity="0.5"/>
+<path d="M-30 510 Q130 486 280 510 T590 510 T990 510" fill="none" stroke="#e8ddc8" stroke-width="5" opacity="0.5"/>
+<path d="M-30 551 Q130 527 280 551 T590 551 T990 551" fill="none" stroke="#f8f7f2" stroke-width="5" opacity="0.5"/>
+<path d="M-30 601 Q130 577 280 601 T590 601 T990 601" fill="none" stroke="#e8ddc8" stroke-width="5" opacity="0.5"/>
+<path d="M0 420 Q120 350 240 398 L340 295 L470 418 L560 350 L670 410 L760 380 L960 420 L960 270 Q770 300 650 255 T350 280 T0 300Z" fill="#e8ddc8" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="610" y="260" width="220" height="115" rx="6" fill="#e8ddc8" stroke="#244c3b" stroke-width="8"/>
+<rect x="630" y="225" width="32" height="40" rx="3" fill="#b69a70" stroke="#244c3b" stroke-width="5"/>
+<rect x="705" y="225" width="32" height="40" rx="3" fill="#b69a70" stroke="#244c3b" stroke-width="5"/>
+<rect x="780" y="225" width="32" height="40" rx="3" fill="#b69a70" stroke="#244c3b" stroke-width="5"/>
+<rect x="640" y="305" width="14" height="28" rx="2" fill="#244c3b" stroke="none" stroke-width="0"/>
+<rect x="674" y="305" width="14" height="28" rx="2" fill="#244c3b" stroke="none" stroke-width="0"/>
+<rect x="708" y="305" width="14" height="28" rx="2" fill="#244c3b" stroke="none" stroke-width="0"/>
+<rect x="742" y="305" width="14" height="28" rx="2" fill="#244c3b" stroke="none" stroke-width="0"/>
+<rect x="776" y="305" width="14" height="28" rx="2" fill="#244c3b" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="960" height="640" rx="0" fill="url(#grain)" stroke="none" stroke-width="0"/>
+<rect x="28" y="28" width="904" height="584" rx="22" fill="none" stroke="#f8f7f2" stroke-width="3"/>
+<rect x="28" y="540" width="904" height="72" rx="0" fill="#244c3b" stroke="none" stroke-width="0"/>
+<text x="62" y="585" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#f8f7f2">Kélibia</text>
+<text x="900" y="582" text-anchor="end" font-family="Arial, sans-serif" font-size="18" letter-spacing="3" fill="#b69a70">ILLUSTRATION · KACHFA</text>
+</svg>

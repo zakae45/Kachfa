@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-label="Illustration de Menzel Temime">
+<title>Illustration originale de Menzel Temime — KACHFA</title>
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#588a7b"/><stop offset="1" stop-color="#f7f5ef"/></linearGradient>
+ <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e8ddc8"/><stop offset="1" stop-color="#c2a16d"/></linearGradient>
+ <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#588a7b"/><stop offset="1" stop-color="#3c5e46"/></linearGradient>
+ <pattern id="grain" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r="1" fill="#f7f5ef" opacity=".15"/><circle cx="15" cy="14" r="1" fill="#3c5e46" opacity=".08"/></pattern>
+</defs>
+<rect width="960" height="640" fill="url(#sky)"/>
+<circle cx="805" cy="153" r="39" fill="#c2a16d" opacity=".95"/>
+<path d="M0 403 Q150 318 310 378 T650 356 T960 396 L960 640 L0 640Z" fill="#3c5e46" opacity=".72"/>
+<path d="M0 374 Q190 294 390 382 T760 346 T960 399 L960 640 L0 640Z" fill="#588a7b" opacity=".72"/>
+
+<rect x="0" y="390" width="960" height="250" rx="0" fill="url(#water)" stroke="none" stroke-width="0"/>
+<path d="M-30 430 Q130 406 280 430 T590 430 T990 430" fill="none" stroke="#e8ddc8" stroke-width="5" opacity="0.5"/>
+<path d="M-30 464 Q130 440 280 464 T590 464 T990 464" fill="none" stroke="#f7f5ef" stroke-width="5" opacity="0.5"/>
+<path d="M-30 502 Q130 478 280 502 T590 502 T990 502" fill="none" stroke="#e8ddc8" stroke-width="5" opacity="0.5"/>
+<path d="M-30 546 Q130 522 280 546 T590 546 T990 546" fill="none" stroke="#f7f5ef" stroke-width="5" opacity="0.5"/>
+<path d="M-30 598 Q130 574 280 598 T590 598 T990 598" fill="none" stroke="#e8ddc8" stroke-width="5" opacity="0.5"/>
+<path d="M0 420 Q120 350 240 398 L340 295 L470 418 L560 350 L670 410 L760 380 L960 420 L960 270 Q770 300 650 255 T350 280 T0 300Z" fill="#e8ddc8" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="0" y="0" width="960" height="640" rx="0" fill="url(#grain)" stroke="none" stroke-width="0"/>
+<rect x="28" y="28" width="904" height="584" rx="22" fill="none" stroke="#f7f5ef" stroke-width="3"/>
+<rect x="28" y="540" width="904" height="72" rx="0" fill="#3c5e46" stroke="none" stroke-width="0"/>
+<text x="62" y="585" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#f7f5ef">Menzel Temime</text>
+<text x="900" y="582" text-anchor="end" font-family="Arial, sans-serif" font-size="18" letter-spacing="3" fill="#c2a16d">ILLUSTRATION · KACHFA</text>
+</svg>

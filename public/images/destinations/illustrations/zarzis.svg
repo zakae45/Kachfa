@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-label="Illustration de Zarzis">
+<title>Illustration originale de Zarzis — KACHFA</title>
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#57929a"/><stop offset="1" stop-color="#f8f4e9"/></linearGradient>
+ <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#edd9b5"/><stop offset="1" stop-color="#bd9462"/></linearGradient>
+ <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#57929a"/><stop offset="1" stop-color="#314d4a"/></linearGradient>
+ <pattern id="grain" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r="1" fill="#f8f4e9" opacity=".15"/><circle cx="15" cy="14" r="1" fill="#314d4a" opacity=".08"/></pattern>
+</defs>
+<rect width="960" height="640" fill="url(#sky)"/>
+<circle cx="726" cy="141" r="48" fill="#bd9462" opacity=".95"/>
+<path d="M0 365 Q150 280 310 340 T650 318 T960 358 L960 640 L0 640Z" fill="#314d4a" opacity=".72"/>
+<path d="M0 432 Q190 352 390 440 T760 404 T960 457 L960 640 L0 640Z" fill="#57929a" opacity=".72"/>
+
+<rect x="0" y="390" width="960" height="250" rx="0" fill="url(#water)" stroke="none" stroke-width="0"/>
+<path d="M-30 423 Q130 399 280 423 T590 423 T990 423" fill="none" stroke="#edd9b5" stroke-width="5" opacity="0.5"/>
+<path d="M-30 465 Q130 441 280 465 T590 465 T990 465" fill="none" stroke="#f8f4e9" stroke-width="5" opacity="0.5"/>
+<path d="M-30 511 Q130 487 280 511 T590 511 T990 511" fill="none" stroke="#edd9b5" stroke-width="5" opacity="0.5"/>
+<path d="M-30 552 Q130 528 280 552 T590 552 T990 552" fill="none" stroke="#f8f4e9" stroke-width="5" opacity="0.5"/>
+<path d="M-30 595 Q130 571 280 595 T590 595 T990 595" fill="none" stroke="#edd9b5" stroke-width="5" opacity="0.5"/>
+<path d="M0 405 Q160 350 340 395 T680 402 T960 385 L960 430 L0 430Z" fill="#edd9b5" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M120 430 L123.6 317.5" fill="none" stroke="#314d4a" stroke-width="9.9" opacity="1" stroke-linecap="round"/>
+<path d="M123.6 317.5 L60.6 254.95" fill="none" stroke="#314d4a" stroke-width="6.3" opacity="1" stroke-linecap="round"/>
+<path d="M123.6 317.5 L92.1 269.125" fill="none" stroke="#314d4a" stroke-width="6.3" opacity="1" stroke-linecap="round"/>
+<path d="M123.6 317.5 L123.6 283.29999999999995" fill="none" stroke="#314d4a" stroke-width="6.3" opacity="1" stroke-linecap="round"/>
+<path d="M123.6 317.5 L155.1 269.125" fill="none" stroke="#314d4a" stroke-width="6.3" opacity="1" stroke-linecap="round"/>
+<path d="M123.6 317.5 L186.60000000000002 254.95" fill="none" stroke="#314d4a" stroke-width="6.3" opacity="1" stroke-linecap="round"/>
+<path d="M830 450 L832.8 362.5" fill="none" stroke="#314d4a" stroke-width="7.699999999999999" opacity="1" stroke-linecap="round"/>
+<path d="M832.8 362.5 L783.8 313.85" fill="none" stroke="#314d4a" stroke-width="4.8999999999999995" opacity="1" stroke-linecap="round"/>
+<path d="M832.8 362.5 L808.3 324.875" fill="none" stroke="#314d4a" stroke-width="4.8999999999999995" opacity="1" stroke-linecap="round"/>
+<path d="M832.8 362.5 L832.8 335.9" fill="none" stroke="#314d4a" stroke-width="4.8999999999999995" opacity="1" stroke-linecap="round"/>
+<path d="M832.8 362.5 L857.3 324.875" fill="none" stroke="#314d4a" stroke-width="4.8999999999999995" opacity="1" stroke-linecap="round"/>
+<path d="M832.8 362.5 L881.8 313.85" fill="none" stroke="#314d4a" stroke-width="4.8999999999999995" opacity="1" stroke-linecap="round"/>
+<path d="M740 390 L742.0 327.5" fill="none" stroke="#314d4a" stroke-width="5.5" opacity="1" stroke-linecap="round"/>
+<path d="M742.0 327.5 L707.0 292.75" fill="none" stroke="#314d4a" stroke-width="3.5" opacity="1" stroke-linecap="round"/>
+<path d="M742.0 327.5 L724.5 300.625" fill="none" stroke="#314d4a" stroke-width="3.5" opacity="1" stroke-linecap="round"/>
+<path d="M742.0 327.5 L742.0 308.5" fill="none" stroke="#314d4a" stroke-width="3.5" opacity="1" stroke-linecap="round"/>
+<path d="M742.0 327.5 L759.5 300.625" fill="none" stroke="#314d4a" stroke-width="3.5" opacity="1" stroke-linecap="round"/>
+<path d="M742.0 327.5 L777.0 292.75" fill="none" stroke="#314d4a" stroke-width="3.5" opacity="1" stroke-linecap="round"/>
+<rect x="0" y="0" width="960" height="640" rx="0" fill="url(#grain)" stroke="none" stroke-width="0"/>
+<rect x="28" y="28" width="904" height="584" rx="22" fill="none" stroke="#f8f4e9" stroke-width="3"/>
+<rect x="28" y="540" width="904" height="72" rx="0" fill="#314d4a" stroke="none" stroke-width="0"/>
+<text x="62" y="585" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#f8f4e9">Zarzis</text>
+<text x="900" y="582" text-anchor="end" font-family="Arial, sans-serif" font-size="18" letter-spacing="3" fill="#bd9462">ILLUSTRATION · KACHFA</text>
+</svg>

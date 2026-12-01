@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-label="Illustration de Gabès">
+<title>Illustration originale de Gabès — KACHFA</title>
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#588a7b"/><stop offset="1" stop-color="#f7f5ef"/></linearGradient>
+ <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e8ddc8"/><stop offset="1" stop-color="#c2a16d"/></linearGradient>
+ <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#588a7b"/><stop offset="1" stop-color="#3c5e46"/></linearGradient>
+ <pattern id="grain" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r="1" fill="#f7f5ef" opacity=".15"/><circle cx="15" cy="14" r="1" fill="#3c5e46" opacity=".08"/></pattern>
+</defs>
+<rect width="960" height="640" fill="url(#sky)"/>
+<circle cx="690" cy="120" r="44" fill="#c2a16d" opacity=".95"/>
+<path d="M0 404 Q150 319 310 379 T650 357 T960 397 L960 640 L0 640Z" fill="#3c5e46" opacity=".72"/>
+<path d="M0 421 Q190 341 390 429 T760 393 T960 446 L960 640 L0 640Z" fill="#588a7b" opacity=".72"/>
+
+<rect x="0" y="390" width="960" height="250" rx="0" fill="url(#water)" stroke="none" stroke-width="0"/>
+<path d="M-30 433 Q130 409 280 433 T590 433 T990 433" fill="none" stroke="#e8ddc8" stroke-width="5" opacity="0.5"/>
+<path d="M-30 475 Q130 451 280 475 T590 475 T990 475" fill="none" stroke="#f7f5ef" stroke-width="5" opacity="0.5"/>
+<path d="M-30 511 Q130 487 280 511 T590 511 T990 511" fill="none" stroke="#e8ddc8" stroke-width="5" opacity="0.5"/>
+<path d="M-30 552 Q130 528 280 552 T590 552 T990 552" fill="none" stroke="#f7f5ef" stroke-width="5" opacity="0.5"/>
+<path d="M-30 585 Q130 561 280 585 T590 585 T990 585" fill="none" stroke="#e8ddc8" stroke-width="5" opacity="0.5"/>
+<path d="M0 405 Q160 350 340 395 T680 402 T960 385 L960 430 L0 430Z" fill="#e8ddc8" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="0" y="0" width="960" height="640" rx="0" fill="url(#grain)" stroke="none" stroke-width="0"/>
+<rect x="28" y="28" width="904" height="584" rx="22" fill="none" stroke="#f7f5ef" stroke-width="3"/>
+<rect x="28" y="540" width="904" height="72" rx="0" fill="#3c5e46" stroke="none" stroke-width="0"/>
+<text x="62" y="585" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#f7f5ef">Gabès</text>
+<text x="900" y="582" text-anchor="end" font-family="Arial, sans-serif" font-size="18" letter-spacing="3" fill="#c2a16d">ILLUSTRATION · KACHFA</text>
+</svg>

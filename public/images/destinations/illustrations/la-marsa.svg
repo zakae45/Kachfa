@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-label="Illustration de La Marsa">
+<title>Illustration originale de La Marsa — KACHFA</title>
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#588a7b"/><stop offset="1" stop-color="#f7f5ef"/></linearGradient>
+ <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e8ddc8"/><stop offset="1" stop-color="#c2a16d"/></linearGradient>
+ <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#588a7b"/><stop offset="1" stop-color="#3c5e46"/></linearGradient>
+ <pattern id="grain" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r="1" fill="#f7f5ef" opacity=".15"/><circle cx="15" cy="14" r="1" fill="#3c5e46" opacity=".08"/></pattern>
+</defs>
+<rect width="960" height="640" fill="url(#sky)"/>
+<circle cx="781" cy="147" r="42" fill="#c2a16d" opacity=".95"/>
+<path d="M0 362 Q150 277 310 337 T650 315 T960 355 L960 640 L0 640Z" fill="#3c5e46" opacity=".72"/>
+<path d="M0 387 Q190 307 390 395 T760 359 T960 412 L960 640 L0 640Z" fill="#588a7b" opacity=".72"/>
+
+<rect x="0" y="420" width="960" height="250" rx="0" fill="url(#water)" stroke="none" stroke-width="0"/>
+<path d="M-30 448 Q130 424 280 448 T590 448 T990 448" fill="none" stroke="#e8ddc8" stroke-width="5" opacity="0.5"/>
+<path d="M-30 494 Q130 470 280 494 T590 494 T990 494" fill="none" stroke="#f7f5ef" stroke-width="5" opacity="0.5"/>
+<path d="M-30 534 Q130 510 280 534 T590 534 T990 534" fill="none" stroke="#e8ddc8" stroke-width="5" opacity="0.5"/>
+<path d="M-30 588 Q130 564 280 588 T590 588 T990 588" fill="none" stroke="#f7f5ef" stroke-width="5" opacity="0.5"/>
+<path d="M-30 631 Q130 607 280 631 T590 631 T990 631" fill="none" stroke="#e8ddc8" stroke-width="5" opacity="0.5"/>
+<path d="M0 435 Q160 380 340 425 T680 432 T960 415 L960 430 L0 430Z" fill="#e8ddc8" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M120 430 L123.6 317.5" fill="none" stroke="#3c5e46" stroke-width="9.9" opacity="1" stroke-linecap="round"/>
+<path d="M123.6 317.5 L60.6 254.95" fill="none" stroke="#3c5e46" stroke-width="6.3" opacity="1" stroke-linecap="round"/>
+<path d="M123.6 317.5 L92.1 269.125" fill="none" stroke="#3c5e46" stroke-width="6.3" opacity="1" stroke-linecap="round"/>
+<path d="M123.6 317.5 L123.6 283.29999999999995" fill="none" stroke="#3c5e46" stroke-width="6.3" opacity="1" stroke-linecap="round"/>
+<path d="M123.6 317.5 L155.1 269.125" fill="none" stroke="#3c5e46" stroke-width="6.3" opacity="1" stroke-linecap="round"/>
+<path d="M123.6 317.5 L186.60000000000002 254.95" fill="none" stroke="#3c5e46" stroke-width="6.3" opacity="1" stroke-linecap="round"/>
+<path d="M830 450 L832.8 362.5" fill="none" stroke="#3c5e46" stroke-width="7.699999999999999" opacity="1" stroke-linecap="round"/>
+<path d="M832.8 362.5 L783.8 313.85" fill="none" stroke="#3c5e46" stroke-width="4.8999999999999995" opacity="1" stroke-linecap="round"/>
+<path d="M832.8 362.5 L808.3 324.875" fill="none" stroke="#3c5e46" stroke-width="4.8999999999999995" opacity="1" stroke-linecap="round"/>
+<path d="M832.8 362.5 L832.8 335.9" fill="none" stroke="#3c5e46" stroke-width="4.8999999999999995" opacity="1" stroke-linecap="round"/>
+<path d="M832.8 362.5 L857.3 324.875" fill="none" stroke="#3c5e46" stroke-width="4.8999999999999995" opacity="1" stroke-linecap="round"/>
+<path d="M832.8 362.5 L881.8 313.85" fill="none" stroke="#3c5e46" stroke-width="4.8999999999999995" opacity="1" stroke-linecap="round"/>
+<path d="M740 390 L742.0 327.5" fill="none" stroke="#3c5e46" stroke-width="5.5" opacity="1" stroke-linecap="round"/>
+<path d="M742.0 327.5 L707.0 292.75" fill="none" stroke="#3c5e46" stroke-width="3.5" opacity="1" stroke-linecap="round"/>
+<path d="M742.0 327.5 L724.5 300.625" fill="none" stroke="#3c5e46" stroke-width="3.5" opacity="1" stroke-linecap="round"/>
+<path d="M742.0 327.5 L742.0 308.5" fill="none" stroke="#3c5e46" stroke-width="3.5" opacity="1" stroke-linecap="round"/>
+<path d="M742.0 327.5 L759.5 300.625" fill="none" stroke="#3c5e46" stroke-width="3.5" opacity="1" stroke-linecap="round"/>
+<path d="M742.0 327.5 L777.0 292.75" fill="none" stroke="#3c5e46" stroke-width="3.5" opacity="1" stroke-linecap="round"/>
+<rect x="0" y="0" width="960" height="640" rx="0" fill="url(#grain)" stroke="none" stroke-width="0"/>
+<rect x="28" y="28" width="904" height="584" rx="22" fill="none" stroke="#f7f5ef" stroke-width="3"/>
+<rect x="28" y="540" width="904" height="72" rx="0" fill="#3c5e46" stroke="none" stroke-width="0"/>
+<text x="62" y="585" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#f7f5ef">La Marsa</text>
+<text x="900" y="582" text-anchor="end" font-family="Arial, sans-serif" font-size="18" letter-spacing="3" fill="#c2a16d">ILLUSTRATION · KACHFA</text>
+</svg>

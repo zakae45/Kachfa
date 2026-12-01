@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-label="Illustration de Ichkeul">
+<title>Illustration originale de Ichkeul — KACHFA</title>
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#57929a"/><stop offset="1" stop-color="#f8f4e9"/></linearGradient>
+ <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#edd9b5"/><stop offset="1" stop-color="#bd9462"/></linearGradient>
+ <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#57929a"/><stop offset="1" stop-color="#314d4a"/></linearGradient>
+ <pattern id="grain" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r="1" fill="#f8f4e9" opacity=".15"/><circle cx="15" cy="14" r="1" fill="#314d4a" opacity=".08"/></pattern>
+</defs>
+<rect width="960" height="640" fill="url(#sky)"/>
+<circle cx="750" cy="104" r="46" fill="#bd9462" opacity=".95"/>
+<path d="M0 386 Q150 301 310 361 T650 339 T960 379 L960 640 L0 640Z" fill="#314d4a" opacity=".72"/>
+<path d="M0 376 Q190 296 390 384 T760 348 T960 401 L960 640 L0 640Z" fill="#57929a" opacity=".72"/>
+
+<rect x="0" y="390" width="960" height="250" rx="0" fill="url(#water)" stroke="none" stroke-width="0"/>
+<path d="M50 440 L50 347" fill="none" stroke="#314d4a" stroke-width="5" opacity="0.8" stroke-linecap="round"/>
+<path d="M115 440 L108 363" fill="none" stroke="#314d4a" stroke-width="5" opacity="0.8" stroke-linecap="round"/>
+<path d="M180 440 L169 355" fill="none" stroke="#314d4a" stroke-width="5" opacity="0.8" stroke-linecap="round"/>
+<path d="M245 440 L234 370" fill="none" stroke="#314d4a" stroke-width="5" opacity="0.8" stroke-linecap="round"/>
+<path d="M310 440 L316 367" fill="none" stroke="#314d4a" stroke-width="5" opacity="0.8" stroke-linecap="round"/>
+<path d="M375 440 L378 362" fill="none" stroke="#314d4a" stroke-width="5" opacity="0.8" stroke-linecap="round"/>
+<path d="M440 440 L448 367" fill="none" stroke="#314d4a" stroke-width="5" opacity="0.8" stroke-linecap="round"/>
+<path d="M505 440 L499 373" fill="none" stroke="#314d4a" stroke-width="5" opacity="0.8" stroke-linecap="round"/>
+<path d="M570 440 L575 361" fill="none" stroke="#314d4a" stroke-width="5" opacity="0.8" stroke-linecap="round"/>
+<path d="M635 440 L645 371" fill="none" stroke="#314d4a" stroke-width="5" opacity="0.8" stroke-linecap="round"/>
+<path d="M700 440 L707 373" fill="none" stroke="#314d4a" stroke-width="5" opacity="0.8" stroke-linecap="round"/>
+<path d="M765 440 L774 346" fill="none" stroke="#314d4a" stroke-width="5" opacity="0.8" stroke-linecap="round"/>
+<path d="M830 440 L832 371" fill="none" stroke="#314d4a" stroke-width="5" opacity="0.8" stroke-linecap="round"/>
+<path d="M895 440 L905 365" fill="none" stroke="#314d4a" stroke-width="5" opacity="0.8" stroke-linecap="round"/>
+<path d="M190 430 q25 -25 50 0" fill="none" stroke="#f8f4e9" stroke-width="4" opacity="0.6"/>
+<path d="M370 470 q25 -25 50 0" fill="none" stroke="#f8f4e9" stroke-width="4" opacity="0.6"/>
+<path d="M650 440 q25 -25 50 0" fill="none" stroke="#f8f4e9" stroke-width="4" opacity="0.6"/>
+<path d="M800 480 q25 -25 50 0" fill="none" stroke="#f8f4e9" stroke-width="4" opacity="0.6"/>
+<rect x="0" y="0" width="960" height="640" rx="0" fill="url(#grain)" stroke="none" stroke-width="0"/>
+<rect x="28" y="28" width="904" height="584" rx="22" fill="none" stroke="#f8f4e9" stroke-width="3"/>
+<rect x="28" y="540" width="904" height="72" rx="0" fill="#314d4a" stroke="none" stroke-width="0"/>
+<text x="62" y="585" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#f8f4e9">Ichkeul</text>
+<text x="900" y="582" text-anchor="end" font-family="Arial, sans-serif" font-size="18" letter-spacing="3" fill="#bd9462">ILLUSTRATION · KACHFA</text>
+</svg>
